@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Aapi Phone</string>
+    <string name="main_heading">Aapi! Mobile ly do 🥺❤️</string>
+    <string name="main_subtitle">Please Aapi, mera purana mobile ab retire hona chahta hai! 😂</string>
+    <string name="button_yes_1">Haan, ly doon gi ❤️</string>
+    <string name="button_yes_2">Bilkul ly doon gi 😍</string>
+    <string name="celebration_title">Yayyyyy! Meri pyari Aapi ne mobile dilwa diya! 😍❤️</string>
+    <string name="celebration_subtitle">Love you Aapi! You\'re the best! 🥰</string>
+    <string name="celebration_badge">OFFICIAL PROMISE SEALED</string>
+    <string name="ask_badge">EMERGENCY REQUEST</string>
+    <string name="replay_confetti">More Confetti! 🎉</string>
+    <string name="reset_button">Ask Again</string>
+    <string name="fun_phone_status">Battery: 1% • Vibes: 0% • Needs New Phone: 1000%</string>
+    <string name="celebration_footer">Screenshot lo Aapi, ab wada pakka ho gaya! 📸💖</string>
+    <string name="cd_crying_character">Cute crying cartoon bunny-bear holding an old cracked mobile phone with a band-aid</string>
+    <string name="cd_happy_character">Cute joyful bunny-bear hugging a brand new shiny pink and purple smartphone with a gold bow</string>
+    <string name="cd_sparkles_icon">Sparkles</string>
+    <string name="cd_heart_icon">Heart</string>
+    <string name="cd_phone_icon">Mobile phone</string>
+    <string name="cd_sound_icon">Celebration pop</string>
+</resources>

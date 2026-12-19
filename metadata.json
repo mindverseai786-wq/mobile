@@ -1,0 +1,6 @@
+{
+  "name": "Aapi Phone",
+  "description": "A cute, funny, and interactive app to lovingly convince Aapi to buy a new mobile phone, complete with floating hearts, sparkles, and celebratory confetti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
